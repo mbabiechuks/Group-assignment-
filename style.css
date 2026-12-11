@@ -1,0 +1,89 @@
+* {
+   margin: 0;
+   padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 25px 4.2%;
+    background: #f7f8fc;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.todo-card {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 7px 24px rgba(36, 65, 150, 0.13);
+}
+
+.todo-header {
+    min-height: 165px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+    border-radius: 22px;
+    padding: 24px;
+    color: white;
+    background: linear-gradient(115deg, #2750cb, #2d59c9);
+}
+.check-icon {
+    width: 85px;
+    height: 90px;
+    display: grid;
+    place-items: center;
+    background: white;
+    border-radius: 15px;
+    color: #3159c9;
+    font-size: 67px;
+    font-weight: bold;
+}
+
+.header-copy h1 {
+    font-size: 65px;
+}
+
+.header-copy p {
+    font-size: 20px;
+    font-style: italic;
+}
+
+.task-entry {
+    display: flex;
+    gap: 19px;
+    padding: 29px 30px;
+}
+
+.task-entry input {
+    flex: 1;
+    min-width: 0;
+    height: 60px;
+    padding: 0 23px;
+    border: 2px solid #e0e1e8;
+    border-radius: 17px;
+    outline: none;
+    font-size: 30px;
+}
+
+.task-entry input::placeholder {
+    color: #858792;
+}
+
+.task-entry button {
+    flex: 0 0 188px;
+    height: 60px;
+    border: none;
+    border-radius: 17px;
+    background: #2160e8;
+    color: white;
+    font-size: 29px;
+    /* font-weight: bold; */
+    cursor: pointer;
+}
+
+.task-entry button:hover {
+    background: #174fc9;
+}

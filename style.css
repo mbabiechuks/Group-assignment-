@@ -57,6 +57,20 @@ body {
     padding: 29px 30px;
 }
 
+ul li{
+    list-style-type: none;
+    padding: 8px 20px; 
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+
+
+}
+ul li.sorted{
+    text-decoration: line-through;
+}
+
 .task-entry input {
     flex: 1;
     min-width: 0;
